@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: intern-frontend:latest
-          imagePullPolicy: Never
+          image: amritha279/natyalaya-frontend:v1
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
