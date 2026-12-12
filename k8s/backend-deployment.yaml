@@ -14,10 +14,10 @@ spec:
       labels:
         app: backend
     spec:
-containers:
-  - name: backend
-    image: amritha279/natyalaya-backend:v1
-    imagePullPolicy: IfNotPresent
+      containers:
+        - name: backend
+          image: amritha279/natyalaya-backend:v1
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
           envFrom:
