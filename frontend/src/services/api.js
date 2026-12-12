@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://natyalaya-backend.onrender.com/api",
+  baseURL: "/api",
 });
 
 // Attach JWT token to every request if present
